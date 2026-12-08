@@ -35,11 +35,15 @@ empty.
 In the surface settings (_Surfaces_ → _Configured Surfaces_):
 
 - **Light an LED while a key is held**: green, red or off.
-- **Variable to drive the green / red LED**: pick a custom variable. The LED is
-  on while the variable is truthy (`true`, `1`, `on`…) and off for `false`,
-  `0`, `off` or an empty value.
+- **Green / red LED expression**: the LED is on while the expression is true
+  or non-zero, and off for `false`, `0`, `off` or an empty value. It is
+  re-evaluated whenever a variable it uses changes. Examples:
+  - `$(custom:on_air)`: follows a custom variable, which buttons can change
+    with the _Custom Variable: Set value_ action (`1` / `0`);
+  - `$(atem:pgm1_input) == 3`: lights while input 3 is on program (use the
+    variable names of your own connections).
 - **Variable to store the side switch position to**: pick a custom variable. It
   is set to `true` when the side switch is in the program position, `false`
   otherwise.
 
-Create the custom variables first in the _Variables_ → _Custom Variables_ tab.
+Create custom variables in the _Variables_ → _Custom Variables_ tab.

@@ -106,7 +106,8 @@ export function encodeLeds(green: boolean, red: boolean): number[] {
 
 /**
  * Interpret a Companion variable value as an on/off LED state.
- * Off: undefined, null, false, 0, '', '0', 'false', 'off', 'no'. Anything else is on.
+ * Off: undefined, null, false, 0, '', '0', 'false', 'off', 'no', and '$NA', which
+ * Companion sends when the expression is empty or invalid. Anything else is on.
  */
 export function isTruthy(value: unknown): boolean {
 	if (value === undefined || value === null) return false
@@ -114,5 +115,6 @@ export function isTruthy(value: unknown): boolean {
 	if (typeof value === 'number') return value !== 0 && !Number.isNaN(value)
 	if (typeof value !== 'string') return true
 	const str = value.trim().toLowerCase()
-	return !(str === '' || str === '0' || str === 'false' || str === 'off' || str === 'no')
+	if (str !== '' && !Number.isNaN(Number(str))) return Number(str) !== 0
+	return !(str === '' || str === 'false' || str === 'off' || str === 'no' || str === '$na')
 }

@@ -37,14 +37,14 @@ export function createTransferVariables(): Array<SurfaceInputVariable | SurfaceO
 		{
 			type: 'output',
 			id: VAR_GREEN_LED,
-			name: 'Variable to drive the green LED',
-			description: 'The green LED is on while this variable is truthy (true, 1, "on"…).',
+			name: 'Green LED expression',
+			description: 'The green LED is on while this expression is true or non-zero, e.g. $(custom:on_air)',
 		},
 		{
 			type: 'output',
 			id: VAR_RED_LED,
-			name: 'Variable to drive the red LED',
-			description: 'The red LED is on while this variable is truthy (true, 1, "on"…).',
+			name: 'Red LED expression',
+			description: 'The red LED is on while this expression is true or non-zero, e.g. $(custom:on_air)',
 		},
 	]
 }

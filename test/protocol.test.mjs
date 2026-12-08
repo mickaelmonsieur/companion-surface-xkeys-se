@@ -52,7 +52,7 @@ test('LED output report', () => {
 })
 
 test('variable values to LED state', () => {
-	for (const v of [true, 1, -1, '1', 'on', 'true', 'yes', 'anything']) assert.equal(isTruthy(v), true, String(v))
-	for (const v of [false, 0, NaN, '', '0', 'false', 'off', 'no', ' OFF ', undefined, null])
+	for (const v of [true, 1, -1, '1', '2.5', 'on', 'true', 'yes', 'anything']) assert.equal(isTruthy(v), true, String(v))
+	for (const v of [false, 0, NaN, '', '0', '0.0', 'false', 'off', 'no', ' OFF ', '$NA', undefined, null])
 		assert.equal(isTruthy(v), false, String(v))
 })

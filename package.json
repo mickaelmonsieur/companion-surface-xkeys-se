@@ -1,6 +1,6 @@
 {
 	"name": "companion-surface-xkeys-se",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "Bitfocus Companion surface module for the legacy X-keys SE keypads (P.I. Engineering)",
 	"main": "dist/main.js",
 	"type": "module",

@@ -15,7 +15,7 @@ to Companion. This module talks to them directly over HID.
 Features:
 
 - every key as a Companion button, laid out like the keypad (2 × 9 + 5 × 8);
-- the green and red indicator LEDs, driven by custom variables and/or lit while
+- the green and red indicator LEDs, driven by Companion expressions and/or lit while
   a key is held;
 - the side switch position, reported to a custom variable.
 
