@@ -1,0 +1,17 @@
+{
+	"$schema": "../node_modules/@companion-surface/base/assets/manifest.schema.json",
+	"type": "surface",
+	"id": "xkeys-se",
+	"name": "X-keys SE",
+	"shortname": "xkeys-se",
+	"description": "Legacy X-keys SE keypads (Professional SE) in software mode",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/mickaelmonsieur/companion-surface-xkeys-se.git",
+	"bugs": "https://github.com/mickaelmonsieur/companion-surface-xkeys-se/issues",
+	"maintainers": [{ "name": "Mickael Monsieur", "github": "mickaelmonsieur" }],
+	"runtime": { "type": "node22", "apiVersion": "0.0.0", "entrypoint": "../dist/main.js" },
+	"keywords": ["xkeys", "x-keys", "piengineering", "professional se"],
+	"products": ["X-keys Professional SE"],
+	"usbIds": [{ "vendorId": 1523, "productIds": [657] }]
+}
